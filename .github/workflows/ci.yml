@@ -23,7 +23,7 @@ jobs:
           if [ -f package.json ]; then echo "exists=true" >> "$GITHUB_OUTPUT"
           else echo "exists=false" >> "$GITHUB_OUTPUT"; echo "::notice::Aún no hay package.json; se omite el build."; fi
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: steps.check.outputs.exists == 'true'
         with:
           node-version: '24'
