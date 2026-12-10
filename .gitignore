@@ -1,0 +1,23 @@
+## Node
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+*.log
+npm-debug.log*
+.turbo/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+## Secretos
+.env
+.env.local
+.env.*.local
+
+## Editor / SO
+.idea/
+.DS_Store
+Thumbs.db
