@@ -6,7 +6,7 @@ Servicio de **Nous** para subida de imágenes (logos de universidades) y correos
 |---|---|
 | **Stack** | Node.js 24 · Express · TypeScript · Zod · Vitest · Azure Blob Storage · Resend · arquitectura hexagonal |
 | **Despliegue** | Azure App Service (`.github/workflows/deploy.yml`) |
-| **Equipo** | `node` — ND-2 |
+| **Equipo** | `node` — @leonardo-200224 (LP) |
 | **Puerto local** | 3001 |
 | **Contrato** | [02-arquitectura.md](https://github.com/rumbo-edu/nous-docs/blob/develop/02-arquitectura.md#nous-notifications) |
 
