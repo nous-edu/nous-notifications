@@ -1,6 +1,6 @@
-# rumbo-notifications
+# nous-notifications
 
-Servicio de **Rumbo** para subida de imágenes (logos de universidades) y correos transaccionales.
+Servicio de **Nous** para subida de imágenes (logos de universidades) y correos transaccionales.
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ Servicio de **Rumbo** para subida de imágenes (logos de universidades) y correo
 | **Despliegue** | Azure App Service (`.github/workflows/deploy.yml`) |
 | **Equipo** | `node` — ND-2 |
 | **Puerto local** | 3001 |
-| **Contrato** | [02-arquitectura.md](https://github.com/rumbo-edu/rumbo-docs/blob/develop/02-arquitectura.md#rumbo-notifications) |
+| **Contrato** | [02-arquitectura.md](https://github.com/rumbo-edu/nous-docs/blob/develop/02-arquitectura.md#nous-notifications) |
 
 ## Endpoints
 | Método | Ruta | Acceso |
@@ -28,11 +28,11 @@ src/adapters/out/storage    AzureBlobImageStorage   (local: Azurite)
 src/adapters/out/email      ResendEmailSender
 src/container.ts            une puertos con adaptadores
 ```
-Guía completa: [03-arquitectura-hexagonal.md](https://github.com/rumbo-edu/rumbo-docs/blob/develop/03-arquitectura-hexagonal.md)
+Guía completa: [03-arquitectura-hexagonal.md](https://github.com/rumbo-edu/nous-docs/blob/develop/03-arquitectura-hexagonal.md)
 
 ## Correr en local
 ```bash
-# Azurite (emulador de Blob) desde rumbo-infra: docker compose up -d azurite
+# Azurite (emulador de Blob) desde nous-infra: docker compose up -d azurite
 cp .env.example .env
 npm install
 npm run dev
