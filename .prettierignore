@@ -1,0 +1,9 @@
+dist/
+coverage/
+node_modules/
+package-lock.json
+.github/
+README.md
+AGENTS.md
+CLAUDE.md
+CONTRIBUTING.md

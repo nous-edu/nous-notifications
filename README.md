@@ -35,7 +35,19 @@ Guía completa: [03-arquitectura-hexagonal.md](https://github.com/nous-edu/nous-
 # Azurite (emulador de Blob) desde nous-infra: docker compose up -d azurite
 cp .env.example .env
 npm install
-npm run dev
+npm run dev            # http://localhost:3001/health
 ```
+
+## Comandos
+| Comando | Qué hace |
+|---------|----------|
+| `npm run dev` | Arranca en modo desarrollo (recarga al guardar) leyendo `.env` |
+| `npm run lint` | ESLint + dependency-cruiser (regla de dependencias de la arquitectura hexagonal) |
+| `npm test` | Pruebas con Vitest (unitarias e integración con supertest) |
+| `npm run typecheck` | Revisa los tipos de TypeScript |
+| `npm run build` | Compila a `dist/` (lo que se despliega en Azure) |
+| `npm start` | Corre lo compilado (`node dist/index.js`) |
+
+Si falta `JWT_SECRET` (mínimo 32 caracteres) o `INTERNAL_API_KEY` (mínimo 16), el servicio no arranca y dice qué falta.
 
 Antes de contribuir lee [CONTRIBUTING.md](CONTRIBUTING.md).
