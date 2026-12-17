@@ -3,7 +3,7 @@ node_modules/
 dist/
 build/
 .next/
-out/
+/out/
 coverage/
 *.log
 npm-debug.log*
